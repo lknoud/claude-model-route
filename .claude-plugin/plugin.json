@@ -1,0 +1,5 @@
+{
+  "name": "model-route",
+  "version": "0.1.0",
+  "description": "Saves usage: easy tasks (typos, renames, small edits, formatting) run on Haiku, hard ones stay on the strongest model, with a label saying which and why. /model-route on|off."
+}

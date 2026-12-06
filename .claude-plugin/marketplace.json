@@ -1,0 +1,5 @@
+{
+  "name": "claude-model-route",
+  "owner": { "name": "lknoud" },
+  "plugins": [{ "name": "model-route", "source": "./" }]
+}
